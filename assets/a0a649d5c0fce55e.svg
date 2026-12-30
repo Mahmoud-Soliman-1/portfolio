@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Strand 1" opacity="0" filter="url(#filter0_ddd_0_1711)">
+<path d="M27.4815 2.42102C32.8661 0.915056 39.0199 0.569092 44.7841 0.202776C50.5584 -0.153364 56.3225 0.019618 62.0969 0.263829C67.861 0.497864 73.6251 1.3526 79.3994 1.63751C85.1635 1.9326 90.9379 2.03435 96.702 1.99365C102.476 1.94278 108.24 1.38313 114.005 1.38313C119.779 1.38313 125.543 1.52558 131.317 1.99365C137.081 2.46172 142.856 3.60137 148.62 4.18137C154.384 4.76137 160.158 5.47365 165.923 5.47365C171.697 5.47365 177.461 4.76137 183.235 4.18137C188.999 3.60137 194.743 2.42102 200.538 1.99365C206.323 1.56628 212.456 0.396109 217.964 1.62734C223.481 2.85857 229.471 5.64664 233.615 9.38102C237.758 13.1154 241.266 18.6203 242.825 24.0438C244.394 29.4572 244.856 36.5087 242.999 41.8712C241.143 47.2337 236.497 53.288 231.687 56.2084C226.887 59.1287 219.953 59.2407 214.148 59.4035C208.343 59.5663 202.61 57.5516 196.846 57.1852C191.071 56.8291 185.307 57.0021 179.533 57.2463C173.769 57.4803 168.005 58.3351 162.23 58.62C156.466 58.9151 150.692 59.0168 144.928 58.9761C139.153 58.9252 133.389 58.3656 127.625 58.3656C121.851 58.3656 116.087 58.508 110.312 58.9761C104.548 59.4442 98.7738 60.5838 93.0097 61.1638C87.2456 61.7438 81.4712 62.4561 75.7071 62.4561C69.9328 62.4561 64.1687 61.7438 58.3943 61.1638C52.6302 60.5838 46.8353 59.4849 41.0917 58.9761C35.3482 58.4673 29.3482 59.3323 23.9328 58.1417C18.5174 56.941 12.5276 55.2519 8.59944 51.8024C4.66098 48.3428 1.31739 42.4715 0.332772 37.4144C-0.651843 32.3673 0.671234 26.1908 2.69175 21.5C4.71226 16.8091 8.34303 12.4438 12.4661 9.26909C16.5994 6.08418 22.0969 3.92699 27.4815 2.42102Z" stroke-width="3.5" stroke="#5BC8E8"/>
+</g>
+<defs>
+<filter id="filter0_ddd_0_1711" x="inf" y="inf" width="-inf" height="-inf" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="4"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.356863 0 0 0 0 0.784314 0 0 0 0 0.909804 0 0 0 1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1711"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="10"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.356863 0 0 0 0 0.784314 0 0 0 0 0.909804 0 0 0 1 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_0_1711" result="effect2_dropShadow_0_1711"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="19"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.356863 0 0 0 0 0.784314 0 0 0 0 0.909804 0 0 0 0.85 0"/>
+<feBlend mode="normal" in2="effect2_dropShadow_0_1711" result="effect3_dropShadow_0_1711"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect3_dropShadow_0_1711" result="shape"/>
+</filter>
+</defs>
+</svg>

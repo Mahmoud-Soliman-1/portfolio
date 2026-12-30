@@ -1,0 +1,25 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1440" height="1013.6" viewBox="0 0 1440 1013.6" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Grid Fade">
+<mask id="mask0_0_1417" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="1014">
+<rect id="Fade Mask" width="1440" height="1013.6" fill="url(#paint0_radial_0_1417)"/>
+</mask>
+<g mask="url(#mask0_0_1417)">
+<g id="Grid Lines" opacity="0.09" filter="url(#filter0_f_0_1417)">
+<path d="M34 0V1013.6M68 0V1013.6M102 0V1013.6M136 0V1013.6M170 0V1013.6M204 0V1013.6M238 0V1013.6M272 0V1013.6M306 0V1013.6M340 0V1013.6M374 0V1013.6M408 0V1013.6M442 0V1013.6M476 0V1013.6M510 0V1013.6M544 0V1013.6M578 0V1013.6M612 0V1013.6M646 0V1013.6M680 0V1013.6M714 0V1013.6M748 0V1013.6M782 0V1013.6M816 0V1013.6M850 0V1013.6M884 0V1013.6M918 0V1013.6M952 0V1013.6M986 0V1013.6M1020 0V1013.6M1054 0V1013.6M1088 0V1013.6M1122 0V1013.6M1156 0V1013.6M1190 0V1013.6M1224 0V1013.6M1258 0V1013.6M1292 0V1013.6M1326 0V1013.6M1360 0V1013.6M1394 0V1013.6M1428 0V1013.6M0 34H1440M0 68H1440M0 102H1440M0 136H1440M0 170H1440M0 204H1440M0 238H1440M0 272H1440M0 306H1440M0 340H1440M0 374H1440M0 408H1440M0 442H1440M0 476H1440M0 510H1440M0 544H1440M0 578H1440M0 612H1440M0 646H1440M0 680H1440M0 714H1440M0 748H1440M0 782H1440M0 816H1440M0 850H1440M0 884H1440M0 918H1440M0 952H1440M0 986H1440" stroke="#5BC8E8"/>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_1417" x="-1.5" y="-1.5" width="1443" height="1016.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="0.75" result="effect1_foregroundBlur_0_1417"/>
+</filter>
+<radialGradient id="paint0_radial_0_1417" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 506.8) scale(720 506.8)">
+<stop/>
+<stop offset="0.55" stop-opacity="0.9"/>
+<stop offset="0.85" stop-opacity="0.35"/>
+<stop offset="1" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
